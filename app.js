@@ -1,0 +1,11 @@
+alert("johnDoe");
+alert("15 years old");
+alert("certified Mobile Application Development");
+alert("PIZZA");
+alert("PLZ");
+alert("PLZZ");
+alert("PLZ");
+alert("PI");
+alert("P");
+alert("My email address is example@example.com");
+alert("Iam trying to learn from the Book A smarter way to learn javascript");
